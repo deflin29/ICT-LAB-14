@@ -204,6 +204,113 @@ footer a:hover {
 }
 
 /* ============================================
+   HOME PAGE STYLES
+   ============================================ */
+
+/* Home Hero Section */
+.home-hero {
+    background: linear-gradient(135deg, #3498db 0%, #2980b9 100%);
+    color: #fff;
+    padding: 80px 20px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.home-hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><circle cx="50" cy="50" r="40" fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="0.5"/></svg>') repeat;
+    opacity: 0.5;
+}
+
+.home-hero h1 {
+    font-size: 2.8em;
+    margin-bottom: 15px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+    color: #fff;
+}
+
+.home-hero h1 i {
+    margin-right: 15px;
+}
+
+.home-hero p {
+    font-size: 1.2em;
+    opacity: 0.95;
+}
+
+/* Home Page Layout */
+.home-page {
+    padding: 60px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.home-page section {
+    background: #fff;
+    border-radius: 15px;
+    padding: 30px;
+    margin-bottom: 40px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+
+.home-page h2 {
+    color: #2C3E50;
+    margin-bottom: 25px;
+}
+
+.home-page h2 i {
+    color: #3498db;
+    margin-right: 10px;
+}
+
+/* Enhanced Footer */
+footer {
+    background: linear-gradient(135deg, #2C3E50 0%, #1a252f 100%);
+    color: #fff;
+    padding: 0;
+    text-align: center;
+    margin-top: 0;
+}
+
+.footer-content {
+    padding: 40px 20px 20px;
+}
+
+.footer-content p {
+    margin: 10px 0;
+    font-size: 1.1em;
+}
+
+.footer-content i {
+    margin-right: 8px;
+    color: #1ABC9C;
+}
+
+.footer-content a {
+    color: #1ABC9C;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer-content a:hover {
+    color: #fff;
+    text-decoration: underline;
+}
+
+.footer-bottom {
+    background: rgba(0, 0, 0, 0.2);
+    padding: 15px 20px;
+    font-size: 0.9em;
+    opacity: 0.8;
+}
+
+/* ============================================
    CONTACT PAGE STYLES
    ============================================ */
 
